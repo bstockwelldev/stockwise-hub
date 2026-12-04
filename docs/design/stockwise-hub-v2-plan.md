@@ -6,6 +6,8 @@ linear_issue: none
 locked_at: 2026-07-17
 ---
 
+> **Shipped Sep 15, 2026** — Phases B–D delivered (PR #1 and PR #2, master `5f4fca8e`); Phase E (git-link) still open. This doc is the locked v2 SPEC, not a live status record.
+>
 > Personal project, no Linear tracker. Source of truth for the v2 implementation
 > (pinning, tools tier, favicons, homepage/PWA onboarding). Supersedes the
 > standalone `DESIGN.md`, which is removed at lock time — this file is now the
@@ -211,20 +213,20 @@ folded into sections 2-3 above — S6 was accepted as-is with no amendments.
 
 ### Phase B - Core
 
-- [ ] `ITEMS` refactor (unify apps/tools/projects, add `domain`/`type`)
-- [ ] Pinning: star toggle, `pinStore` (get/toggle/prune), Pinned row render
-- [ ] Tools section: flagship + platform cards, green/blue accent tiers
-- [ ] Favicons: Google s2 proxy + letter-tile `onerror` fallback
-- [ ] Search: extend match to tools/tags; highlight instead of hide for Tools
-- [ ] Keyboard: `/`, `Ctrl+K`, `Esc`, `Enter`; `aria-pressed` on toggles/filters
-- [ ] Remove dead "Live only" filter; fix `--text-faint` contrast
-- [ ] Banner: `userAgentData` detection + manual fallback tabs, dismissal persistence
-- [ ] PWA: `manifest.webmanifest`, `icon-192.png`, `icon-512.png`; `beforeinstallprompt` wiring
+- [x] `ITEMS` refactor (unify apps/tools/projects, add `domain`/`type`)
+- [x] Pinning: star toggle, `pinStore` (get/toggle/prune), Pinned row render
+- [x] Tools section: flagship + platform cards, green/blue accent tiers
+- [x] Favicons: Google s2 proxy + letter-tile `onerror` fallback
+- [x] Search: extend match to tools/tags; highlight instead of hide for Tools
+- [x] Keyboard: `/`, `Ctrl+K`, `Esc`, `Enter`; `aria-pressed` on toggles/filters
+- [x] Remove dead "Live only" filter; fix `--text-faint` contrast
+- [x] Banner: `userAgentData` detection + manual fallback tabs, dismissal persistence
+- [x] PWA: `manifest.webmanifest`, `icon-192.png`, `icon-512.png`; `beforeinstallprompt` wiring
 
 ### Phase C - Verify
 
-- [ ] Manual pass per S3 Tests list, desktop + mobile viewport, in local preview
-- [ ] Confirm no console errors from favicon/localStorage edge cases
+- [x] Manual pass per S3 Tests list, desktop + mobile viewport, in local preview
+- [x] Confirm no console errors from favicon/localStorage edge cases
 
 ### Phase D - Rollout
 
