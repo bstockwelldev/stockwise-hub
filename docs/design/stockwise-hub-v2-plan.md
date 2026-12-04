@@ -6,6 +6,8 @@ linear_issue: none
 locked_at: 2026-07-17
 ---
 
+**Status: shipped 2026-09-15 (PR #1, PR #2).** This SPEC is now a historical record; current state lives in the README and `index.html`.
+
 > Personal project, no Linear tracker. Source of truth for the v2 implementation
 > (pinning, tools tier, favicons, homepage/PWA onboarding). Supersedes the
 > standalone `DESIGN.md`, which is removed at lock time — this file is now the
