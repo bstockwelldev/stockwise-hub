@@ -914,15 +914,6 @@
       lang: "TypeScript", tags: ["ai"], live: true,
     },
     {
-      id: "pokecoach-vgc", type: "project",
-      name: "PokeVGC Coach",
-      desc: "Oracle-powered VGC coaching app with meta intel and battle assistance.",
-      url: "https://pokecoach-vgc.vercel.app",
-      repo: "https://github.com/bstockwelldev/pokecoach-vgc",
-      domain: "pokecoach-vgc.vercel.app",
-      lang: "TypeScript", tags: ["ai"], live: true,
-    },
-    {
       id: "draft-league-platform", type: "project",
       name: "Draft League Platform",
       desc: "Platform for running fantasy-style draft leagues — rosters, picks, and standings.",
@@ -930,15 +921,6 @@
       repo: "https://github.com/bstockwelldev/draft-league-platform",
       domain: "draft-league-platform.vercel.app",
       lang: "HTML", tags: ["utility"], live: true,
-    },
-    {
-      id: "business-branding-manager", type: "project",
-      name: "Business Branding Manager",
-      desc: "Manages branding assets — logos, palettes, voice — for a new IP or business line.",
-      url: "https://business-branding-manager-web.vercel.app",
-      repo: "https://github.com/bstockwelldev/business-branding-manager-web",
-      domain: "business-branding-manager-web.vercel.app",
-      lang: "TypeScript", tags: ["utility"], live: true,
     },
     {
       id: "board-game-sim-ai", type: "project",
@@ -961,24 +943,22 @@
       lang: "TypeScript", tags: ["ai", "utility"], live: true,
     },
     {
-      id: "task-queue-board-manager", type: "project",
-      name: "Task Queue Board Manager",
-      desc: "Kanban-style board for managing task queues, built as a v0 prototype.",
-      url: "https://v0-task-queue-board-manager.vercel.app",
-      repo: "https://github.com/bstockwelldev/v0-task-queue-board-manager",
-      domain: "v0-task-queue-board-manager.vercel.app",
-      icon: "task-queue-board-manager.png",
-      lang: "TypeScript", tags: ["utility"], live: true,
+      id: "primordial-tactics", type: "project",
+      name: "Primordial Tactics",
+      desc: "Browser-based tactical RPG — practice battles live on Vercel.",
+      url: "https://primordial-tactics-web.vercel.app",
+      repo: "https://github.com/bstockwelldev/primordial-tactics-web",
+      domain: "primordial-tactics-web.vercel.app",
+      lang: "TypeScript", tags: ["tabletop"], live: true,
     },
     {
-      id: "micro-ui-agent-builder", type: "project",
-      name: "Micro UI Agent Builder",
-      desc: "pnpm monorepo: Next.js studio + AI SDK v6 + shared package for micro-UI agent flows.",
-      url: "https://micro-ui-agent-builder.vercel.app",
-      repo: "https://github.com/bstockwelldev/micro-ui-agent-builder",
-      domain: "micro-ui-agent-builder.vercel.app",
-      icon: "micro-ui-agent-builder.png",
-      lang: "TypeScript", tags: ["ai", "utility"], live: true,
+      id: "ai-learning-app-shell", type: "project",
+      name: "AI Learning App Shell",
+      desc: "Duolingo-style AI learning app — projects as the spine, mastery gates, FSRS scheduling.",
+      url: "https://ai-learning-app-shell.vercel.app",
+      repo: "https://github.com/bstockwelldev/ai-learning-app-shell",
+      domain: "ai-learning-app-shell.vercel.app",
+      lang: "TypeScript", tags: ["ai"], live: true,
     },
     {
       id: "prompt-guardrails-core", type: "package",
@@ -1348,8 +1328,8 @@
     document.getElementById("clock-time").textContent = now.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
     document.getElementById("clock-date").textContent = now.toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
   }
-  document.getElementById("footer-updated").textContent =
-    "last synced " + new Date().toLocaleDateString([], { year: "numeric", month: "short", day: "numeric" });
+  // Static deploy date — bump on every change (see README); never render today's date.
+  document.getElementById("footer-updated").textContent = "last synced Dec 4, 2026";
   updateClock();
   setInterval(updateClock, 1000 * 30);
 
