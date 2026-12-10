@@ -738,7 +738,7 @@
     <div class="quicklinks">
       <a class="qlink" href="https://github.com/bstockwelldev" target="_blank" rel="noopener">GitHub</a>
       <a class="qlink" href="https://vercel.com/brandon-stockwells-projects" target="_blank" rel="noopener">Vercel</a>
-      <a class="qlink" href="https://github.com/bstockwelldev/stockwise-productions" target="_blank" rel="noopener">stockwise-productions</a>
+      <a class="qlink" href="https://stockwise-productions.vercel.app/" target="_blank" rel="noopener">Stockwise Productions</a>
       <a class="qlink" href="https://docs.google.com/document/d/1QnFcI0lBlqDmt1ny6nq-9Lp20D6yWn_4bwBMpcusYS8/edit?tab=t.0" target="_blank" rel="noopener">Brandon_Stockwell_Resume</a>
       <a class="qlink" href="https://www.linkedin.com/in/brandon-stockwell/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
@@ -834,6 +834,7 @@
       desc: "AI-assisted platform for designing, ideating, and playtesting tabletop games end to end.",
       url: "https://tabletop-studio.vercel.app",
       repo: "https://github.com/bstockwelldev/tabletop-studio",
+      private: true, // repo is private: hide the Code link
       domain: "tabletop-studio.vercel.app",
       icon: "tabletop-studio.png",
       lang: "TypeScript", tags: ["ai", "tabletop"], live: true,
@@ -844,6 +845,7 @@
       desc: "Writer AI copilot workspace for building narratives — outlining, drafting, and revision in one flow.",
       url: "https://scrybe-web-app.vercel.app",
       repo: "https://github.com/bstockwelldev/scrybe-web-app",
+      private: true, // repo is private: hide the Code link
       domain: "scrybe-web-app.vercel.app",
       icon: "scrybe.png",
       lang: "TypeScript", tags: ["ai", "utility"], live: true,
@@ -854,6 +856,7 @@
       desc: "Local-first AI research lab — eval harness, experiment store, and results dashboard.",
       url: "https://ai-lab-rouge.vercel.app",
       repo: "https://github.com/bstockwelldev/ai-lab",
+      private: true, // repo is private: hide the Code link
       domain: "ai-lab-rouge.vercel.app",
       icon: "ai-lab.png",
       lang: "TypeScript", tags: ["ai", "utility"], live: true,
@@ -892,6 +895,7 @@
       desc: "Methodology & standards portfolio — decomposition, prompt controls, evaluation, and architecture doctrine, readable as plain HTML or explored as a 3D graph.",
       url: "https://theagenticengineer.vercel.app",
       repo: "https://github.com/bstockwelldev/atomicflow-portfolio",
+      private: true, // repo is private: hide the Code link
       domain: "theagenticengineer.vercel.app",
       lang: "TypeScript", tags: ["ai", "utility"], live: true,
     },
@@ -901,6 +905,7 @@
       desc: "Builder tool for Atomic Problem Solving — context-preserving decomposition and layered abstraction.",
       url: "https://aps-builder.vercel.app",
       repo: "https://github.com/bstockwelldev/atomicflow-portfolio",
+      private: true, // repo is private: hide the Code link
       domain: "aps-builder.vercel.app",
       lang: "TypeScript", tags: ["ai", "utility"], live: true,
     },
@@ -919,6 +924,7 @@
       desc: "Platform for running fantasy-style draft leagues — rosters, picks, and standings.",
       url: "https://draft-league-platform.vercel.app",
       repo: "https://github.com/bstockwelldev/draft-league-platform",
+      private: true, // repo is private: hide the Code link
       domain: "draft-league-platform.vercel.app",
       lang: "HTML", tags: ["utility"], live: true,
     },
@@ -928,6 +934,7 @@
       desc: "AI-driven simulator for running board game matchups and balance testing.",
       url: "https://board-game-sim-ai.vercel.app",
       repo: "https://github.com/bstockwelldev/board-game-sim-ai",
+      private: true, // repo is private: hide the Code link
       domain: "board-game-sim-ai.vercel.app",
       icon: "board-game-sim-ai.png",
       lang: "TypeScript", tags: ["ai", "tabletop"], live: true,
@@ -938,6 +945,7 @@
       desc: "Workspace for iterating on and refining prompts, built as a v0 prototype.",
       url: "https://v0-prompt-refinery-theta.vercel.app",
       repo: "https://github.com/bstockwelldev/v0-prompt-refinery",
+      private: true, // repo is private: hide the Code link
       domain: "v0-prompt-refinery-theta.vercel.app",
       icon: "prompt-refinery.png",
       lang: "TypeScript", tags: ["ai", "utility"], live: true,
@@ -957,6 +965,7 @@
       desc: "Duolingo-style AI-directed learning app — lesson plans, projects, micro-tasks, and daily rewards; first use case is learning game design.",
       url: "https://ai-learning-app-shell.vercel.app",
       repo: "https://github.com/bstockwelldev/ai-learning-app-shell",
+      private: true, // repo is private: hide the Code link
       domain: "ai-learning-app-shell.vercel.app",
       lang: "TypeScript", tags: ["ai", "utility"], live: true,
     },
@@ -977,6 +986,7 @@
       url: "https://www.npmjs.com/package/@bstockwelldev/prompt-rubric",
       npmUrl: "https://www.npmjs.com/package/@bstockwelldev/prompt-rubric",
       repo: "https://github.com/bstockwelldev/prompt-rubric",
+      private: true, // repo is private: hide the Code link
       domain: "www.npmjs.com",
       lang: "TypeScript", tags: ["ai", "utility"], version: "0.1.0",
     },
@@ -1184,7 +1194,7 @@
         </div>
         <div class="card-links">
           <a class="primary" href="${p.url}" target="_blank" rel="noopener">Visit</a>
-          <a class="secondary" href="${p.repo}" target="_blank" rel="noopener">Code</a>
+          ${p.repo && !p.private ? `<a class="secondary" href="${p.repo}" target="_blank" rel="noopener">Code</a>` : ""}
         </div>
       </div>`;
   }
@@ -1224,7 +1234,7 @@
         </div>
         <div class="card-links">
           ${p.npmUrl ? `<a class="primary" href="${p.npmUrl}" target="_blank" rel="noopener">npm</a>` : ""}
-          <a class="${p.npmUrl ? "secondary" : "primary"}" href="${p.repo}" target="_blank" rel="noopener">Code</a>
+          ${p.repo && !p.private ? `<a class="${p.npmUrl ? "secondary" : "primary"}" href="${p.repo}" target="_blank" rel="noopener">Code</a>` : ""}
         </div>
       </div>`;
   }
