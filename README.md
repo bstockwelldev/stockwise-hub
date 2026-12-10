@@ -19,6 +19,7 @@ Edit the `ITEMS` array in `index.html`. Each entry:
   label: "Short label",           // type "tool" only, e.g. "Deployments"
   url: "https://project.vercel.app",
   repo: "https://github.com/bstockwelldev/project",  // omit for type "tool"
+  private: true,           // repo is private: hides the "Code" button (visitors would hit a GitHub 404)
   domain: "project.vercel.app",   // drives the favicon
   lang: "TypeScript",
   tags: ["ai", "tabletop", "utility"],
@@ -39,14 +40,5 @@ The footer "last synced" date comes from the file's last-modified date (the depl
 
 ## Deploy discipline
 
-**Important:** this Vercel project is not git-linked. Every change requires
-two steps, or the live site and the repo will drift:
-
-1. Commit and push to `bstockwelldev/stockwise-hub`.
-2. Redeploy to Vercel production (currently done via a one-off file upload,
-   not an automatic git-triggered build).
-
-To remove this footgun permanently, import the repo at
-[vercel.com/new](https://vercel.com/new) and pick `bstockwelldev/stockwise-hub`
-— that enables auto-deploy on push and step 2 goes away. This is a one-time
-setup that needs the repo owner's own GitHub OAuth approval in the browser.
+The Vercel project is git-linked: a push to `master` deploys production automatically
+(verified 2026-12-10 — deployments carry the merge commit SHA). Merge to `master`; no manual upload step.
