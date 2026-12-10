@@ -20,7 +20,9 @@ Edit the `ITEMS` array in `index.html`. Each entry:
   url: "https://project.vercel.app",
   repo: "https://github.com/bstockwelldev/project",  // omit for type "tool"
   private: true,           // repo is private: hides the "Code" button (visitors would hit a GitHub 404)
-  domain: "project.vercel.app",   // drives the favicon
+  domain: "project.vercel.app",   // drives the favicon (Google favicon service)
+  icon: "project.png",     // optional: local file in icons/ instead; `false` = letter badge (site has no favicon)
+  iconOnLight: true,       // optional: icon art is dark-on-transparent, so show it on a light tile
   lang: "TypeScript",
   tags: ["ai", "tabletop", "utility"],
   live: true,
